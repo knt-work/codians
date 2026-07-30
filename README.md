@@ -6,6 +6,9 @@
 
 Each agent has one clear responsibility. Together, they help move a feature from an initial idea to an approved implementation without allowing requirements, UX decisions, architecture, code, and tests to drift apart.
 
+<img width="1672" height="941" alt="ChatGPT Image Jul 30, 2026, 09_52_58 PM" src="https://github.com/user-attachments/assets/90b00edc-e5df-44d9-89c0-9c47f7cc9f5d" />
+
+
 ---
 
 ## Agent Team
